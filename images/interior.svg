@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300">
+  <rect width="100%" height="100%" fill="#5a1919"></rect>
+  <text x="50%" y="50%" fill="#fff" font-size="26" font-family="Arial" dominant-baseline="middle" text-anchor="middle">
+    Our Place
+  </text>
+</svg>
